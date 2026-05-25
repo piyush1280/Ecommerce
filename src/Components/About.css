@@ -1,0 +1,13 @@
+.about {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.about h1 {
+  margin-bottom: 25px;
+}
+
+.about p {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
